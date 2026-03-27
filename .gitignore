@@ -1,0 +1,21 @@
+# API Keys and local config
+.env
+secret.json
+service_account.json
+
+# Environment
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Local Data and Logs
+logs/
+output/
+data/*.sqlite
+data/*.db
+data/temp/
+
+# OS specific
+.DS_Store
+Thumbs.db

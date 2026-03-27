@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+readability-lxml
+dateparser
+python-dateutil
+rapidfuzz
+scikit-learn
+nltk
+pandas
+googlesearch-python
+python-dotenv
+sqlalchemy
+pydantic
+tqdm
+feedparser
